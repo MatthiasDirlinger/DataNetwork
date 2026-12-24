@@ -1,0 +1,80 @@
+html,body {
+  background-color: #F3F4F6;
+  height: 100%;
+  width: 100%;
+  margin: 0%; padding: 0;
+  font-family: Verdana, Arial;
+  font-size: 1em;
+  overflow: hidden;
+  color: #222;
+}
+ 
+a {
+  color: #8B4500;
+  text-decoration: none;
+}
+ 
+a:hover {
+  color: #000000;
+  text-decoration: underline;
+}
+ 
+#map {
+  height: 95%;
+  width: 100%;
+  padding: 0; margin: 0;
+}
+
+#content {
+  font-size: 1em;
+}
+ 
+#osm {
+  font-size: 0.7em;
+  font-style: italic;
+  margin-bottom: 0px;
+}
+
+.titleArea {
+	background-color: #FFFFFF;	
+	width:100%;
+	border-bottom: 1px dashed black;
+}
+.titleArea img {
+	float:left;
+}
+.titleName {
+	font-family: Verdana;
+	font-weight:bold;
+	font-size: 14px;
+}
+.time {
+	margin-top:1px;
+	font-size: 10px;
+	width:100%;
+}
+.comment {
+	font-size: 12px;
+	margin:1px;
+}
+.weatherData {
+	color: #0000ff;
+}
+.status {
+	font-size: 12px;
+	margin:1px;
+	color: darkgreen;
+}
+.cpa {
+	font-size: 12px;
+	margin: 1px;
+}
+.aprslist span{
+	font-size:12px;
+	vertical-align: text-top;
+}
+
+.olPopupCloseBox {
+  background: url("img/close.gif") no-repeat;
+  cursor: pointer;
+}

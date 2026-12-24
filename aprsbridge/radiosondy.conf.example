@@ -1,0 +1,3 @@
+# radiosondy.conf / wettersonde.conf (Richtung out)
+if src=OE3MUC-15,OE3MUC-11  then replace ",qAU,OE3XSA-15:" ":" ; accept
+reject

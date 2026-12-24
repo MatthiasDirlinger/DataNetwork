@@ -1,0 +1,12 @@
+[Unit]
+Description=Winlink HF Gateway (XARA -> winlinkserver)
+After=network.target xara@OE3XVR.service
+Wants=xara@OE3XVR.service
+
+[Service]
+ExecStart=/data/winlinkgw/winlinkgw -c /data/winlinkgw.conf
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

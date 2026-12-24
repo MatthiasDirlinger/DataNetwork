@@ -1,0 +1,4 @@
+# sonde-db.conf (Filter fuer Sonde in die Datenbank)
+if dst=APLWS2 symbol=/O ; accept
+if dst=APZM4A symbol=\o ; accept
+reject

@@ -1,0 +1,23 @@
+# winlinkgw - eingehendes VARA-HF-Gateway (XARA -> winlinkserver)
+# Aufbau: [sektion], key = value, Kommentare mit # ! ;
+
+[station]
+callsign = OE3XVR
+bandwidth = 2300          ; 500 | 2300 | 2750
+
+[xara]
+host = 127.0.0.1
+command_port = 8300       ; Data-Port ist automatisch command_port + 1
+
+[winlink]
+host = 127.0.0.1
+port = 8772
+client_password = CMSTelnet   ; leer = kein Auto-Login, Bytes nur durchleiten
+
+[session]
+connect_timeout = 10
+idle_timeout = 300
+max_duration = 1800
+
+[log]
+level = info              ; debug | info | error

@@ -1,0 +1,2216 @@
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_1=232;TS1_2=262;TS1_3=2323;TS2_1=9
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=11 pong=11 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=17 pong=17 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=23 pong=23 drop=0
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_1=232;TS1_2=262;TS1_3=9;TS2_1=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=6 pong=5 drop=0
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_1=232;TS1_2=262;TS1_3=9;TS2_1=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=11 pong=11 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=17 pong=17 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=23 pong=23 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=29 pong=29 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=35 pong=35 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=41 pong=41 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=47 pong=47 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=53 pong=53 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=59 pong=59 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=65 pong=65 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=71 pong=71 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=77 pong=77 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=83 pong=83 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=89 pong=89 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=95 pong=95 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=101 pong=101 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=107 pong=107 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=113 pong=113 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=119 pong=119 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=125 pong=125 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=131 pong=131 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=137 pong=137 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=143 pong=143 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=149 pong=149 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=155 pong=155 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=161 pong=161 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=167 pong=167 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=173 pong=173 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=179 pong=179 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=185 pong=185 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=191 pong=191 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=197 pong=197 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=203 pong=203 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=209 pong=209 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=215 pong=215 drop=0
+mmdvmclient: state=5 rx=38 tx=11 ping=221 pong=221 drop=0
+mmdvmclient: state=5 rx=38 tx=18 ping=227 pong=227 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=233 pong=233 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=239 pong=239 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=245 pong=245 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=251 pong=251 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=257 pong=257 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=263 pong=263 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=269 pong=269 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=275 pong=275 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=281 pong=281 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=287 pong=287 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=293 pong=293 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=299 pong=299 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=305 pong=305 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=311 pong=311 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=317 pong=317 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=323 pong=323 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=329 pong=329 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=335 pong=335 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=341 pong=341 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=347 pong=347 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=353 pong=353 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=359 pong=359 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=365 pong=365 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=371 pong=371 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=377 pong=377 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=383 pong=383 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=389 pong=389 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=395 pong=395 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=401 pong=401 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=407 pong=407 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=413 pong=413 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=419 pong=419 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=425 pong=425 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=431 pong=431 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=437 pong=437 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=443 pong=443 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=449 pong=449 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=455 pong=455 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=461 pong=461 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=467 pong=467 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=473 pong=473 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=479 pong=479 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=485 pong=485 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=491 pong=491 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=497 pong=497 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=503 pong=503 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=509 pong=509 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=515 pong=515 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=521 pong=521 drop=0
+mmdvmclient: state=5 rx=38 tx=25 ping=527 pong=527 drop=0
+mmdvmclient: state=5 rx=38 tx=40 ping=533 pong=533 drop=0
+mmdvmclient: state=5 rx=38 tx=45 ping=539 pong=539 drop=0
+mmdvmclient: state=5 rx=38 tx=45 ping=545 pong=545 drop=0
+mmdvmclient: state=5 rx=38 tx=45 ping=551 pong=551 drop=0
+mmdvmclient: state=5 rx=38 tx=48 ping=557 pong=557 drop=0
+mmdvmclient: state=5 rx=38 tx=60 ping=563 pong=563 drop=0
+mmdvmclient: state=5 rx=38 tx=60 ping=569 pong=569 drop=0
+mmdvmclient: state=5 rx=38 tx=60 ping=575 pong=575 drop=0
+mmdvmclient: state=5 rx=38 tx=60 ping=581 pong=581 drop=0
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=47 tx=60 ping=587 pong=587 drop=0
+mmdvmclient: state=5 rx=47 tx=60 ping=593 pong=593 drop=0
+mmdvmclient: state=5 rx=47 tx=60 ping=599 pong=599 drop=0
+mmdvmclient: state=5 rx=47 tx=60 ping=605 pong=605 drop=0
+mmdvmclient: stopped (rx=47 tx=60)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS1_3=9;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS1_3=9;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=6 pong=5 drop=0
+mmdvmclient: state=5 rx=38 tx=1 ping=12 pong=11 drop=0
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: state=5 rx=102 tx=1 ping=18 pong=17 drop=0
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: state=5 rx=217 tx=7 ping=24 pong=23 drop=0
+mmdvmclient: state=5 rx=217 tx=19 ping=30 pong=29 drop=0
+mmdvmclient: state=5 rx=217 tx=19 ping=36 pong=35 drop=0
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: state=5 rx=235 tx=19 ping=42 pong=41 drop=0
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: <- DMRD len=55 src=2628779 tg=232
+mmdvmclient: stopped (rx=347 tx=19)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS1_3=9;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 9 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=34 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: stopped (rx=34 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS1_3=9;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 9 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 3 talkgroups
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_1=232;TS1_2=262;TS2_1=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 3 talkgroups
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=6 pong=5 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=12 pong=11 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=18 pong=17 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=24 pong=23 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=30 pong=29 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=36 pong=35 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=42 pong=41 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=48 pong=47 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=54 pong=53 drop=0
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 3 talkgroups
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=6 pong=5 drop=0
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 3 talkgroups
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 3 talkgroups
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=6 pong=5 drop=0
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 3 talkgroups
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=11 pong=11 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=17 pong=17 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=23 pong=23 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=29 pong=29 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=35 pong=35 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=41 pong=41 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=47 pong=47 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=53 pong=53 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=59 pong=59 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=65 pong=65 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=71 pong=71 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=77 pong=77 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=83 pong=83 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=89 pong=89 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=95 pong=95 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=101 pong=101 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=107 pong=107 drop=0
+mmdvmclient: state=5 rx=38 tx=6 ping=113 pong=113 drop=0
+mmdvmclient: state=5 rx=38 tx=12 ping=119 pong=119 drop=0
+mmdvmclient: state=5 rx=38 tx=12 ping=125 pong=125 drop=0
+mmdvmclient: stopped (rx=38 tx=12)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 3 talkgroups
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (301 byte)
+mmdvmclient: -> RPTO TS1_1=232;TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=11 pong=11 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=17 pong=17 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=23 pong=23 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=29 pong=29 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=35 pong=35 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=41 pong=41 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=47 pong=47 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=53 pong=53 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=59 pong=59 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=65 pong=65 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=71 pong=71 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=77 pong=77 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=83 pong=83 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=89 pong=89 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=95 pong=95 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=101 pong=101 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=107 pong=107 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=113 pong=113 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=119 pong=119 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=125 pong=125 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=131 pong=131 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=137 pong=137 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=143 pong=143 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=149 pong=149 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=155 pong=155 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=161 pong=161 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=167 pong=167 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=173 pong=173 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=179 pong=179 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=185 pong=185 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=191 pong=191 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=197 pong=197 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=203 pong=203 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=209 pong=209 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=215 pong=215 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=221 pong=221 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=227 pong=227 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=233 pong=233 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=239 pong=239 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=245 pong=245 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=251 pong=251 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=257 pong=257 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=263 pong=263 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=269 pong=269 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=275 pong=275 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=281 pong=281 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=287 pong=287 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=293 pong=293 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=299 pong=299 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=305 pong=305 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=311 pong=311 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=317 pong=317 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=323 pong=323 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=329 pong=329 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=335 pong=335 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=341 pong=341 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=347 pong=347 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=353 pong=353 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=359 pong=359 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=365 pong=365 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=371 pong=371 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=377 pong=377 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=383 pong=383 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=389 pong=389 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=395 pong=395 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=401 pong=401 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=407 pong=407 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=413 pong=413 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=419 pong=419 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=425 pong=425 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=431 pong=431 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=437 pong=437 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=443 pong=443 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=449 pong=449 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=455 pong=455 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=461 pong=461 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=467 pong=467 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=473 pong=473 drop=0
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: state=5 rx=135 tx=0 ping=479 pong=479 drop=0
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320225 tg=2323
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=139 tx=0 ping=485 pong=485 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=491 pong=491 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=497 pong=497 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=503 pong=503 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=139 tx=0 ping=509 pong=509 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=515 pong=515 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=521 pong=521 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=527 pong=527 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=139 tx=0 ping=533 pong=533 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=539 pong=539 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=545 pong=545 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=551 pong=551 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=139 tx=0 ping=557 pong=557 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=563 pong=563 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=569 pong=569 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=575 pong=575 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=139 tx=0 ping=581 pong=581 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=587 pong=587 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=593 pong=593 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=599 pong=599 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=139 tx=0 ping=605 pong=605 drop=0
+mmdvmclient: state=5 rx=139 tx=0 ping=611 pong=611 drop=0
+mmdvmclient: stopped (rx=139 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+out
+mmdvmclient: -> RPTL 232082
+mmdvmclient: RPTACK challenge 00038a92 (echo)
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (302 byte)
+mmdvmclient: -> RPTO TS1_1=232;TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=11 pong=11 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=17 pong=17 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=23 pong=23 drop=0
+mmdvmclient: booked TG 232 (TS1)
+mmdvmclient: booked TG 262 (TS1)
+mmdvmclient: booked TG 232 (TS2)
+mmdvmclient: booked TG 2323 (TS2)
+mmdvmclient: state=5 rx=38 tx=0 ping=29 pong=29 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=35 pong=35 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=41 pong=41 drop=0
+mmdvmclient: stopped (rx=38 tx=0)
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+noout
+mmdvmclient: -> RPTL 232082
+mmdvmclient: RPTACK challenge 00038a92 (echo)
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (302 byte)
+mmdvmclient: -> RPTO TS1_1=232;TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: booking skipped (noout)
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: <- DMRD len=55 src=4000 tg=9
+mmdvmclient: state=5 rx=38 tx=0 ping=5 pong=5 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=11 pong=11 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=17 pong=17 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=23 pong=23 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=38 tx=0 ping=29 pong=29 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=35 pong=35 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=41 pong=41 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=47 pong=47 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=38 tx=0 ping=53 pong=53 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=59 pong=59 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=65 pong=65 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=71 pong=71 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=38 tx=0 ping=77 pong=77 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=83 pong=83 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=89 pong=89 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=95 pong=95 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=38 tx=0 ping=101 pong=101 drop=0
+mmdvmclient: state=5 rx=38 tx=0 ping=107 pong=107 drop=0
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: <- DMRD len=55 src=2624049 tg=262
+mmdvmclient: state=5 rx=49 tx=0 ping=113 pong=113 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=119 pong=119 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=125 pong=125 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=131 pong=131 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=137 pong=137 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=143 pong=143 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=149 pong=149 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=155 pong=155 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=161 pong=161 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=167 pong=167 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=173 pong=173 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=179 pong=179 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=185 pong=185 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=191 pong=191 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=197 pong=197 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=203 pong=203 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=209 pong=209 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=215 pong=215 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=221 pong=221 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=227 pong=227 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=233 pong=233 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=239 pong=239 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=245 pong=245 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=251 pong=251 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=257 pong=257 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=263 pong=263 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=269 pong=269 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=275 pong=275 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=281 pong=281 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=287 pong=287 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=293 pong=293 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=299 pong=299 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=305 pong=305 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=311 pong=311 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=49 tx=0 ping=317 pong=317 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=323 pong=323 drop=0
+mmdvmclient: state=5 rx=49 tx=0 ping=329 pong=329 drop=0
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: <- DMRD len=55 src=2327006 tg=232
+mmdvmclient: state=5 rx=91 tx=0 ping=335 pong=335 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=91 tx=0 ping=341 pong=341 drop=0
+mmdvmclient: state=5 rx=91 tx=0 ping=347 pong=347 drop=0
+mmdvmclient: state=5 rx=91 tx=0 ping=353 pong=353 drop=0
+mmdvmclient: state=5 rx=91 tx=0 ping=359 pong=359 drop=0
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=91 tx=0 ping=365 pong=365 drop=0
+mmdvmclient: state=5 rx=91 tx=0 ping=371 pong=371 drop=0
+mmdvmclient: state=5 rx=91 tx=0 ping=377 pong=377 drop=0
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: state=5 rx=91 tx=0 ping=383 pong=383 drop=38
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=91 tx=0 ping=389 pong=389 drop=38
+mmdvmclient: state=5 rx=91 tx=0 ping=395 pong=395 drop=38
+mmdvmclient: state=5 rx=91 tx=0 ping=401 pong=401 drop=38
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: dropped outbound DMRD (tg 2323)
+mmdvmclient: <- DMRD len=55 src=2320240 tg=2323
+mmdvmclient: state=5 rx=148 tx=0 ping=407 pong=407 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=413 pong=413 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=419 pong=419 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=425 pong=425 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=431 pong=431 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=437 pong=437 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=443 pong=443 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=449 pong=449 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=455 pong=455 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=461 pong=461 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=467 pong=467 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=473 pong=473 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=479 pong=479 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=485 pong=485 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=491 pong=491 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=497 pong=497 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=503 pong=503 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=509 pong=509 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=515 pong=515 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=521 pong=521 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=527 pong=527 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=533 pong=533 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=539 pong=539 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=545 pong=545 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=551 pong=551 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=557 pong=557 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=563 pong=563 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=569 pong=569 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=575 pong=575 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=581 pong=581 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=587 pong=587 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=593 pong=593 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=599 pong=599 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=605 pong=605 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=611 pong=611 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=617 pong=617 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=623 pong=623 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=629 pong=629 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=635 pong=635 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=641 pong=641 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=647 pong=647 drop=94
+mmdvmclient: booking skipped (noout)
+mmdvmclient: state=5 rx=148 tx=0 ping=653 pong=653 drop=94
+mmdvmclient: state=5 rx=148 tx=0 ping=659 pong=659 drop=94
+mmdvmclient: master closed the link, re-login
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: state=0 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: state=0 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: state=0 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: state=0 rx=148 tx=0 ping=665 pong=665 drop=94
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: dropped outbound DMRD (tg 232)
+mmdvmclient: dropped outbound DMRD (tg 232)
+mmdvmclient: dropped outbound DMRD (tg 232)
+mmdvmclient: dropped outbound DMRD (tg 232)
+mmdvmclient: dropped outbound DMRD (tg 232)
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: state=0 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: state=0 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: state=0 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=148 tx=0 ping=665 pong=665 drop=99
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: stopped (rx=148 tx=0)

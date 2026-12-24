@@ -1,0 +1,27 @@
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+noout
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=0 tx=0 ping=0 pong=0 drop=0
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: stopped (rx=0 tx=0)
+2026-12-10 16:07:42 mmdvmclient beendet, Neustart in 5 s
+mmdvmclient: datarouter uplink connected (udp)
+mmdvmclient: id 232082 to master 44.143.78.72:55555, router 127.0.0.1:4790, direction in+noout
+mmdvmclient: -> RPTL 232082
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: state=1 rx=0 tx=0 ping=0 pong=0 drop=0
+mmdvmclient: login stuck in state 1, retry
+mmdvmclient: -> RPTL 232082
+mmdvmclient: RPTACK challenge 00038a92 (echo)
+mmdvmclient: -> RPTK (sha256, 40 hex)
+mmdvmclient: -> RPTC (302 byte)
+mmdvmclient: -> RPTO TS1_1=232;TS1_2=262;TS2_1=232;TS2_2=2323 (override)
+mmdvmclient: logged in to 44.143.78.72:55555 as 232082
+mmdvmclient: announced 4 talkgroups
+mmdvmclient: booking skipped (noout)
+mmdvmclient: stopped (rx=0 tx=0)
+2026-12-10 16:08:24 mmdvmclient beendet, Neustart in 5 s

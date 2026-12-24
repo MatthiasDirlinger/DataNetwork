@@ -1,0 +1,5 @@
+# dapnetserver RIC mapping
+# Format: <CALLSIGN> <RIC> [RIC ...]
+# Jeder Gateway announce'd seine RICs als Typ-9-Ziel im Router.
+
+OE3MUC 3

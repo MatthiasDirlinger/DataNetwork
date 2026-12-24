@@ -1,0 +1,31 @@
+# aprsbridge - Filter/Replace-Konfiguration
+#
+# Regeln werden von oben nach unten geprueft; die erste passende if-Zeile
+# entscheidet. Eine Zeile:
+#
+#   if <Bedingung...> [then <Aktion...>] [; accept|reject]
+#
+# Bedingungen (UND-verknuepft; Komma in einem Wert = ODER, * = Praefix):
+#   src=OE3MUC*              Quellrufzeichen
+#   dst=APLWS2               Zielrufzeichen
+#   path=OE3XSA-15           Pfadeintrag
+#   symbol=/O                Symbolgruppe + Symbol (2 Zeichen)
+#   ptype=!                  Payload-Typ (erstes Payload-Zeichen)
+#   posvalid                 gueltige Position erkannt
+#   has=",qAU,OE3XSA-15:"    Substring in der Rohzeile
+#
+# Aktionen (hinter then):
+#   replace "alt" "neu"      alle Vorkommen in der Zeile ersetzen;
+#                            Platzhalter {src} {dst} {path} {obj}
+#   setsrc CALL              Header-Rufzeichen ersetzen
+#   setdst CALL              Header-Ziel ersetzen
+#   addpath ENTRY            Pfadeintrag anhaengen
+#   delpath ENTRY            Pfadeintrag entfernen
+#
+# Abschluss: 'reject' (Default: alles Unpassende verwerfen) oder 'accept'.
+#
+# Beispiel (Richtung in, alte aprsbridge.php-Regeln):
+if symbol=/O posvalid  then replace "{src}" "AT3MUK" ; accept
+if src=OE3MUC*         then replace "OE3MUC" "AT3MUK" ; accept
+if symbol=\J           then replace "{src}" "AT3MUK" ; accept
+reject
