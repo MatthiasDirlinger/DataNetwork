@@ -380,8 +380,30 @@ static int db_query(struct dbconn *db, const char *sql)
 static void sql_escape(char *out, size_t outcap, const char *in, size_t inlen)
 {
     size_t o = 0;
-    for (size_t i = 0; i < inlen && o + 2 < outcap; i++) {
+    for (size_t i = 0; i < inlen && o + 2 < outcap; ) {
         unsigned char c = (unsigned char)in[i];
+        /* Ungueltige UTF-8-Sequenzen durch '?' ersetzen: MySQL (utf8mb4)
+         * lehnt sonst den ganzen INSERT mit Fehler 1366 ab. */
+        if (c >= 0x80) {
+            size_t need = 0;
+            if ((c & 0xE0) == 0xC0) need = 2;
+            else if ((c & 0xF0) == 0xE0) need = 3;
+            else if ((c & 0xF8) == 0xF0) need = 4;
+            int valid = need > 0 && i + need <= inlen;
+            if (valid)
+                for (size_t k = 1; k < need; k++)
+                    if (((unsigned char)in[i + k] & 0xC0) != 0x80) { valid = 0; break; }
+            if (valid && o + need + 1 < outcap) {
+                memcpy(out + o, in + i, need);
+                o += need;
+                i += need;
+            } else {
+                out[o++] = '?';
+                i++;
+            }
+            continue;
+        }
+        i++;
         switch (c) {
         case 0:  if (o + 3 >= outcap) break; out[o++] = '\\'; out[o++] = '0'; break;
         case '\n': out[o++] = '\\'; out[o++] = 'n'; break;
