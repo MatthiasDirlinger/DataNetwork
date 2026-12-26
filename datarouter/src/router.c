@@ -372,17 +372,23 @@ static int peer_wants_routing(const char *name)
     return want;
 }
 
-static int peer_permits_type(const char *peer_name, uint8_t type)
+static int peer_announces_type(const char *peer_name, uint8_t type)
 {
-    int idx = peer_find(peer_name);
-    if (idx < 0)
-        return strchr(peer_name, ':') != NULL;   /* data endpoint */
-    struct dr_peer *p = &g.peers[idx];
-    pthread_mutex_lock(&p->lock);
-    int allowed = !p->filter_active ||
-        (p->filter[type >> 3] & (1u << (type & 7)));
-    pthread_mutex_unlock(&p->lock);
-    return allowed;
+    int ok = 1;
+    pthread_mutex_lock(&g.peer_lock);
+    for (int i = 0; i < DR_MAX_PEERS; i++) {
+        struct dr_peer *p = &g.peers[i];
+        if (!p->used || strcmp(p->name, peer_name))
+            continue;
+        pthread_mutex_lock(&p->lock);
+        if (type > DR_TYPE_ROUTING &&
+            (!p->types_known || !(p->types[type >> 3] & (1u << (type & 7)))))
+            ok = 0;
+        pthread_mutex_unlock(&p->lock);
+        break;
+    }
+    pthread_mutex_unlock(&g.peer_lock);
+    return ok;
 }
 
 /* Doppelte Zustellung an denselben Endpunkt verhindern: derselbe Paket-
@@ -469,7 +475,7 @@ static int forward_by_destination(const uint8_t *buf, size_t len,
                 routes[i].peer[flen] == ':')
                 continue;
         }
-        if (!peer_permits_type(routes[i].peer, pkt->type)) {
+        if (!peer_announces_type(routes[i].peer, pkt->type)) {
             if (!blocked_peer[0])
                 snprintf(blocked_peer, sizeof(blocked_peer), "%s", routes[i].peer);
             blocked++;
@@ -542,7 +548,7 @@ static int forward_packet(const uint8_t *buf, size_t len,
     for (int i = 0; i < route_count; i++) {
         if (from && !strcmp(routes[i].peer, from))
             continue;
-        if (!peer_permits_type(routes[i].peer, pkt->type))
+        if (!peer_announces_type(routes[i].peer, pkt->type))
             continue;
         if (peer_send_name(routes[i].peer, out, olen) == 0)
             sent = 1;
@@ -565,12 +571,14 @@ static int forward_packet(const uint8_t *buf, size_t len,
         if (from && !strcmp(p->name, from))
             continue;
         pthread_mutex_lock(&p->lock);
-        int allowed = !p->filter_active ||
-            (p->filter[pkt->type >> 3] & (1u << (pkt->type & 7)));
-        /* Kein Typfilter zwischen Routern: frueher wurde hier verlangt,
-         * dass der Peer den Typ im Heartbeat ankündigt.  Das blockierte
-         * Weiterleitung ueber Router, die den Typ lokal nicht haben
-         * (z. B. APRS ueber FreeDMR zu KS0NOD). */
+        /* Permit-Filter zwischen Routern entfernt. */
+        int allowed = 1;
+        /* Der Peer hat im Heartbeat gemeldet, welche Typen hinter ihm
+         * erreichbar sind.  Meldet er nichts, bekommt er nichts. */
+        if (allowed && pkt->type > DR_TYPE_ROUTING &&
+            (!p->types_known ||
+             !(p->types[pkt->type >> 3] & (1u << (pkt->type & 7)))))
+            allowed = 0;
         pthread_mutex_unlock(&p->lock);
         if (!allowed)
             continue;
@@ -674,8 +682,6 @@ static void process_routing_info(const struct dr_packet *pkt, const char *from,
             int m = metric + 1;
             if (m > g.cfg.max_hops)
                 continue;
-            if (!peer_permits_type(from, type))
-                continue;
             route_set_dynamic(type, from, (uint8_t)m, ttl);
         }
     }
@@ -699,8 +705,6 @@ static void process_routing_info(const struct dr_packet *pkt, const char *from,
             if (!dst_id && dst_type <= DR_TYPE_ROUTING)
                 continue;
             if (from_is_peer) {
-                if (!peer_permits_type(from, dst_type))
-                    continue;
                 int m = metric + 1;
                 if (m > g.cfg.max_hops)
                     continue;
@@ -1157,8 +1161,6 @@ void router_advertise(void)
         for (int type = 5; type <= 255 && count < 255; type++) {
             if (!local_type[type] && !best_peer[type][0])
                 continue;
-            if (!peer_permits_type(names[k], (uint8_t)type))
-                continue;
             payload[9 + count * 2] = (uint8_t)type;
             payload[10 + count * 2] = 0;
             count++;
@@ -1173,8 +1175,6 @@ void router_advertise(void)
              * In der Tabelle bleiben lokale und Remote-Eintraege weiterhin
              * gleichzeitig stehen. */
             if (!dst_routes[d].local && !strcmp(dst_routes[d].peer, names[k]))
-                continue;
-            if (!peer_permits_type(names[k], dst_routes[d].type))
                 continue;
             dr_put64(payload + payload_length, dst_routes[d].dst_id);
             payload[payload_length + 8] = dst_routes[d].type;
