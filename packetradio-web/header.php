@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <title>packetradio.at – CB-Funk &amp; Packet Radio</title>
 <meta name="description" content="Packet Radio, CB-APRS und Mailbox rund um Krems-Egelsee – Knoten KS0NOD, KS1NOD, HK3NOD und HU1NOD.">
-<link rel="stylesheet" href="/style.css">
+<style><?php echo file_get_contents(__DIR__ . "/style.css"); ?></style>
 <link rel="icon" href="/favicon.ico">
 </head>
 <body>
