@@ -32,7 +32,7 @@
 #define DR_TYPE_HEARTBEAT    1
 #define DR_TYPE_APRS         10
 #define APRS_MAX             512
-#define MAX_CLIENTS          16
+#define MAX_CLIENTS          64
 #define RECONNECT_SECONDS    10
 #define DUPE_SLOTS           128
 #define DUPE_WINDOW_MS       5000
@@ -168,6 +168,25 @@ static int send_all(int fd, const void *data, size_t len)
     return 0;
 }
 
+/* Senden an lokale Clients ohne zu blockieren: liest ein Client nicht
+ * (oder ist weg), wird nur er verworfen - der Server laeuft weiter. */
+static int send_all_client(int fd, const void *data, size_t len)
+{
+    const uint8_t *b = data;
+    size_t off = 0;
+    while (off < len) {
+        ssize_t n = send(fd, b + off, len - off,
+                         MSG_NOSIGNAL | MSG_DONTWAIT);
+        if (n < 0) {
+            if (errno == EINTR) continue;
+            return -1;
+        }
+        if (n == 0) return -1;
+        off += (size_t)n;
+    }
+    return 0;
+}
+
 static int resolve(const char *host, uint16_t port, struct sockaddr_in *out)
 {
     memset(out, 0, sizeof(*out));
@@ -291,7 +310,7 @@ static void to_local_clients_except(const char *line, size_t len, int skip_fd)
     for (int i = 0; i < MAX_CLIENTS; i++) {
         if (clients[i].fd < 0 || clients[i].fd == skip_fd) continue;
         if (!filter_match(&clients[i].filter, line, len)) continue;
-        if (send_all(clients[i].fd, out, len) == 0)
+        if (send_all_client(clients[i].fd, out, len) == 0)
             clients[i].lines_out++;
         else {
             close(clients[i].fd);
@@ -1277,7 +1296,7 @@ int main(int argc, char **argv)
                                           "# aprsserver 1.0\r\n"
                                           "# logresp %s verified, server APRSBRIDGE\r\n",
                                           call);
-                        send_all(clients[i].fd, reply, (size_t)rl);
+                        (void)send_all_client(clients[i].fd, reply, (size_t)rl);
                         snprintf(clients[i].callsign,
                                  sizeof(clients[i].callsign), "%s", call);
                         /* Many clients put the filter into the login line:

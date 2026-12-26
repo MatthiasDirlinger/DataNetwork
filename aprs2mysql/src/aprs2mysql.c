@@ -203,6 +203,16 @@ static int mysql_send_packet(int fd, const unsigned char *payload, size_t len, u
 
 static void mysql_error_packet(const unsigned char *p, size_t len)
 {
+    /* Fehler nur einmal pro Minute ausgeben - bei Dauerfehlern (z.B. ein
+     * kaputter Datensatz) soll der Dienst ruhig weiterlaufen. */
+    static time_t last_print;
+    static unsigned long suppressed;
+    time_t now = time(NULL);
+    if (last_print && now - last_print < 60) { suppressed++; return; }
+    if (suppressed)
+        fprintf(stderr, "aprs2mysql: %lu weitere DB-Fehler ignoriert\n", suppressed);
+    suppressed = 0;
+    last_print = now;
     if (len >= 3) {
         unsigned int code = (unsigned int)p[1] | ((unsigned int)p[2] << 8);
         fprintf(stderr, "mysql: Fehler %u: %.*s\n", code,
@@ -369,7 +379,7 @@ static int db_query(struct dbconn *db, const char *sql)
     if (len > 0 && p[0] == 0xFF) {
         mysql_error_packet(p, len);
         free(p);
-        return -1;
+        return -2;      /* SQL-Fehler: Verbindung bleibt benutzbar */
     }
     free(p);
     return 0;
@@ -454,6 +464,22 @@ static int parse_int_field(const char *s, int *out)
     return 0;
 }
 
+/* Anweisung ausfuehren: SQL-Fehler (z.B. ungueltige Daten) werden ignoriert,
+ * der Datensatz wird uebersprungen; nur bei Verbindungsfehlern wird die
+ * DB-Verbindung neu aufgebaut und die Anweisung einmal wiederholt. */
+static int db_exec(struct dbconn *db, const char *sql)
+{
+    int r = db_query(db, sql);
+    if (r == 0) return 0;
+    if (r == -2) return -1;
+    db_close(db);
+    if (db_connect(db) < 0) return -1;
+    r = db_query(db, sql);
+    if (r == 0) return 0;
+    if (r != -2) db_close(db);
+    return -1;
+}
+
 static int store_position(struct dbconn *db, const char *name, double lat, double lon,
                           char sg, char sym, int course, int speed,
                           const char *comment, const char *raw)
@@ -486,10 +512,7 @@ static int store_position(struct dbconn *db, const char *name, double lat, doubl
         sg ? "'" : "", sg ? esg : "NULL", sg ? "'" : "",
         sym ? "'" : "", sym ? esym : "NULL", sym ? "'" : "",
         course_s, speed_s, ecomment);
-    if (db_query(db, q) < 0) {
-        db_close(db);
-        if (db_connect(db) == 0 && db_query(db, q) < 0) return -1;
-    }
+    (void)db_exec(db, q);
     snprintf(q, sizeof(q),
         "INSERT IGNORE INTO %s (name,ts,lat,lon,symbolgroup,symbol,course,speed,comment,raw_line) "
         "VALUES ('%s',%ld,%.6f,%.6f,%s%s%s,%s%s%s,%s,%s,'%s','%s')",
@@ -497,10 +520,7 @@ static int store_position(struct dbconn *db, const char *name, double lat, doubl
         sg ? "'" : "", sg ? esg : "NULL", sg ? "'" : "",
         sym ? "'" : "", sym ? esym : "NULL", sym ? "'" : "",
         course_s, speed_s, ecomment, eraw);
-    if (db_query(db, q) < 0) {
-        db_close(db);
-        if (db_connect(db) == 0 && db_query(db, q) < 0) return -1;
-    }
+    (void)db_exec(db, q);
     return 0;
 }
 
