@@ -115,31 +115,6 @@ return [
             'note' => 'udphub OE3XVR',
         ],
 
-        // ---- KS0NOD -------------------------------------------------
-        'KS0NOD' => [
-            'base' => 'http://10.123.106.101:8001',
-            'kind' => 'router',
-            'note' => 'datarouter KS0NOD',
-        ],
-        'KS0NOD-APRS' => [
-            'base' => 'http://10.123.106.101:8010',
-            'kind' => 'aprs',
-            'parent' => 'KS0NOD',
-            'note' => 'aprsserver KS0NOD',
-        ],
-        'KS0NOD-APRS-AX25' => [
-            'base' => 'http://10.123.106.101:8118',
-            'kind' => 'aprsax25',
-            'parent' => 'KS0NOD-APRS',
-            'note' => 'aprsax25bridge KS0NOD',
-        ],
-        'KS0NOD-udphub' => [
-            'base' => 'http://10.123.106.101:8008',
-            'kind' => 'udphub',
-            'parent' => 'KS0NOD',
-            'note' => 'udphub KS0NOD',
-        ],
-
         // ---- Winlinkserver (B2F-Gateway, DRTR Typ 11) ----------------
         'OE3XVR-WINLINK' => [
             'base' => 'http://44.143.70.5:8011',
