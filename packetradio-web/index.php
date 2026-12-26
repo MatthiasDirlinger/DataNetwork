@@ -8,7 +8,7 @@
 <section class="hero">
   <p class="eyebrow">Krems an der Donau &middot; Egelsee &middot; JN78SK</p>
   <h1>CB-Funk &amp; Packet Radio<br>in &Ouml;sterreich</h1>
-  <p class="lead">Packet Radio, APRS und Mailbox auf UKW &ndash; betrieben von AT3MUK. Von hier aus werden die Knoten KS0NOD, KS1NOD, HK3NOD und HU1NOD vernetzt.</p>
+  <p class="lead">Packet Radio, APRS und Mailbox &ndash; betrieben von AT3MUK. Von hier aus werden die Knoten KS0NOD, KS1NOD, HK3NOD und HU1NOD vernetzt.</p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="https://cbaprs.at/" target="_blank" rel="noopener">CB-APRS &ouml;ffnen</a>
     <a class="btn btn-ghost" href="#dienste">Dienste ansehen</a>
@@ -40,7 +40,7 @@
 <section class="section" id="knoten">
   <div class="section-head">
     <h2>Knoten &amp; Systeme</h2>
-    <p>UKW-Packet-Radio auf CH-24 CB.</p>
+    <p>Packet-Radio auf CH-24 CB.</p>
   </div>
   <div class="grid">
     <article class="card">
