@@ -878,9 +878,34 @@ static void send_router_frame_as(const uint8_t *frame, size_t length,
         ulog( "udphub: datarouter send: %s\n", strerror(errno));
 }
 
+/* Ziel fuer das Routing in den datarouter: erster un-wiederholter Digi
+ * (naechster Via-Hop); sind alle Via-Hops schon wiederholt (Frame kam
+ * ueber Funk/xnet herein), der letzte Via-Hop; ohne Via-Pfad das
+ * Zielrufzeichen (Rueckgabe 0 = frame[0]). */
+static int routing_target_offset(const uint8_t *frame, size_t length)
+{
+    if (length < 14)
+        return 0;
+    if (frame[13] & 0x01)       /* source address is the last address */
+        return 0;
+
+    int offset = 14;
+    int last_repeated = 0;
+    while (offset + AX25_ADDRESS_LEN + 2 <= (int)length) {
+        uint8_t ssid_byte = frame[offset + 6];
+        if (!(ssid_byte & 0x80))     /* H bit not set: next hop */
+            return offset;
+        last_repeated = offset;
+        if (ssid_byte & 0x01)        /* last address */
+            break;
+        offset += AX25_ADDRESS_LEN;
+    }
+    return last_repeated;
+}
+
 static void forward_to_datarouter(const uint8_t *frame, size_t length)
 {
-    int dest_offset = routing_destination_offset(frame, length);
+    int dest_offset = routing_target_offset(frame, length);
     send_router_frame_as(frame, length, dest_offset);
 }
 
