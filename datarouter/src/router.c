@@ -372,25 +372,6 @@ static int peer_wants_routing(const char *name)
     return want;
 }
 
-static int peer_announces_type(const char *peer_name, uint8_t type)
-{
-    int ok = 1;
-    pthread_mutex_lock(&g.peer_lock);
-    for (int i = 0; i < DR_MAX_PEERS; i++) {
-        struct dr_peer *p = &g.peers[i];
-        if (!p->used || strcmp(p->name, peer_name))
-            continue;
-        pthread_mutex_lock(&p->lock);
-        if (type > DR_TYPE_ROUTING &&
-            (!p->types_known || !(p->types[type >> 3] & (1u << (type & 7)))))
-            ok = 0;
-        pthread_mutex_unlock(&p->lock);
-        break;
-    }
-    pthread_mutex_unlock(&g.peer_lock);
-    return ok;
-}
-
 static int peer_permits_type(const char *peer_name, uint8_t type)
 {
     int idx = peer_find(peer_name);
@@ -488,8 +469,7 @@ static int forward_by_destination(const uint8_t *buf, size_t len,
                 routes[i].peer[flen] == ':')
                 continue;
         }
-        if (!peer_permits_type(routes[i].peer, pkt->type) ||
-            !peer_announces_type(routes[i].peer, pkt->type)) {
+        if (!peer_permits_type(routes[i].peer, pkt->type)) {
             if (!blocked_peer[0])
                 snprintf(blocked_peer, sizeof(blocked_peer), "%s", routes[i].peer);
             blocked++;
@@ -562,8 +542,7 @@ static int forward_packet(const uint8_t *buf, size_t len,
     for (int i = 0; i < route_count; i++) {
         if (from && !strcmp(routes[i].peer, from))
             continue;
-        if (!peer_permits_type(routes[i].peer, pkt->type) ||
-            !peer_announces_type(routes[i].peer, pkt->type))
+        if (!peer_permits_type(routes[i].peer, pkt->type))
             continue;
         if (peer_send_name(routes[i].peer, out, olen) == 0)
             sent = 1;
@@ -588,12 +567,10 @@ static int forward_packet(const uint8_t *buf, size_t len,
         pthread_mutex_lock(&p->lock);
         int allowed = !p->filter_active ||
             (p->filter[pkt->type >> 3] & (1u << (pkt->type & 7)));
-        /* Der Peer hat im Heartbeat gemeldet, welche Typen hinter ihm
-         * erreichbar sind.  Meldet er nichts, bekommt er nichts. */
-        if (allowed && pkt->type > DR_TYPE_ROUTING &&
-            (!p->types_known ||
-             !(p->types[pkt->type >> 3] & (1u << (pkt->type & 7)))))
-            allowed = 0;
+        /* Kein Typfilter zwischen Routern: frueher wurde hier verlangt,
+         * dass der Peer den Typ im Heartbeat ankündigt.  Das blockierte
+         * Weiterleitung ueber Router, die den Typ lokal nicht haben
+         * (z. B. APRS ueber FreeDMR zu KS0NOD). */
         pthread_mutex_unlock(&p->lock);
         if (!allowed)
             continue;
