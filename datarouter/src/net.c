@@ -66,6 +66,19 @@ static const uint8_t *router_heartbeat(uint32_t *len)
     }
     pthread_mutex_unlock(&g.data_lock);
 
+    /* Alle Typen, fuer die es Routen gibt, ebenfalls melden: ein Router
+     * ohne lokalen Dienst dieses Typs (z. B. FreeDMR ohne APRS) kann die
+     * Pakete trotzdem durchleiten - der Peer darf sie ihm dann senden. */
+    {
+        static struct dr_route routes[256];
+        int rc = route_list(routes, 256);
+        for (int i = 0; i < rc; i++) {
+            int t = routes[i].type;
+            if (!routes[i].is_default && t > DR_TYPE_ROUTING && t < 256)
+                mask[t >> 3] |= (uint8_t)(1u << (t & 7));
+        }
+    }
+
     /* Typ 4 anmelden: "ich will Routing-Ankuendigungen". Nur wer das
      * meldet, bekommt Typ-4-Pakete - alle anderen Programme (APRS, DMR,
      * DAPNET, ...) sehen davon nichts mehr. */
