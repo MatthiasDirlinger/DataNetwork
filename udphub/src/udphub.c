@@ -1513,24 +1513,12 @@ static void load_table_file(void)
         uint16_t port = 0;
         if (parse_ipv4_port(address_text, &ip, &port, 1) != 0)
             continue;
-        /* Optionale Zusatzfelder (neu): last_heard frames_in frames_out */
-        long saved_last = 0;
-        unsigned long long saved_in = 0, saved_out = 0;
-        char *t = strtok_r(NULL, " \t\r\n", &save);
-        if (t) saved_last = atol(t);
-        t = strtok_r(NULL, " \t\r\n", &save);
-        if (t) saved_in = strtoull(t, NULL, 10);
-        t = strtok_r(NULL, " \t\r\n", &save);
-        if (t) saved_out = strtoull(t, NULL, 10);
         struct hub_user *user = add_or_update_user(callsign, ip, port, 0,
                                                    no_spoof, bcast_in,
                                                    bcast_out, get_all,
                                                    !has_ssid);
         if (user) {
-            user->last_heard = saved_last > 0 ? (time_t)saved_last
-                                              : time(NULL);  /* Gnadenfrist */
-            user->frames_in = saved_in;
-            user->frames_out = saved_out;
+            user->last_heard = time(NULL);   /* grace period after restart */
             restored++;
         }
     }
@@ -1638,10 +1626,8 @@ static void write_table_file(void)
         struct in_addr ip;
         ip.s_addr = htonl(user->ip_address);
         inet_ntop(AF_INET, &ip, address, sizeof(address));
-        fprintf(file, "%s %s %s:%u %ld %llu %llu\n", callsign_text,
-                flags, address, user->port, (long)user->last_heard,
-                (unsigned long long)user->frames_in,
-                (unsigned long long)user->frames_out);
+        fprintf(file, "%s %s %s:%u\n", callsign_text, flags, address,
+                user->port);
     }
     fprintf(file, "# frames=%llu users=%d\n",
             (unsigned long long)total_frames, user_count);
