@@ -9,7 +9,10 @@ geleitet (H-Bit setzen, FCS neu, naechstes Ziel).
 - UDP-Port: 93 (-p), Web-API: 8008 (--api)
 - Optionen: -a Peer-to-Peer, -b <call> Broadcast-Zielruf, -i <static.cfg>,
   -w <hosts-Datei>, -O, -v, -d <ms> Dupe-Fenster, --router <host:port>,
-  --udp/--tcp, --no-crc, --reorder <ms>, --trace
+  --udp/--tcp, --no-crc, --reorder <ms>, --trace, --aprs
+- --aprs: empfangene AX.25-UI-Frames (PID 0xF0) zusaetzlich als APRS-IS-Zeile
+  (DRTR Typ 10, Rundruf) direkt in den Router schicken; macht aprsax25bridge
+  auf dem Host entbehrlich (5-s-Dupefilter gegen Echos)
 - static.cfg-Format: CALL [Flags] IP:PORT (hostspezifisch, nicht im Repo)
   Flags u.a. p (no-spoof), A (get-all), b (broadcast-in), B (broadcast-out)
 - Build: make

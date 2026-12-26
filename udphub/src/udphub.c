@@ -102,6 +102,7 @@ static int router_socket = -1;
 
 static struct sockaddr_in router_address;
 static int router_enabled = 0;
+static int aprs_forward = 0;   /* --aprs: APRS-Frames direkt als Typ 10 in den Router */
 static int router_use_tcp = 1;
 static time_t last_heartbeat;
 static time_t last_routing_announce;
@@ -1397,6 +1398,129 @@ static void reorder_flush(uint64_t now)
     }
 }
 
+/* ---------- optionaler APRS-Modus (--aprs) ----------
+ * Wandelt empfangene AX.25-UI-Frames (PID 0xF0) in APRS-IS-Zeilen um und
+ * schickt sie als DRTR Typ 10 (Rundruf) in den Router - wie aprsax25bridge,
+ * nur direkt im udphub. */
+#define APRS_LINE_MAX   512
+#define APRS_DUPE_MAX   128
+#define APRS_DUPE_SEC   5
+static struct { uint32_t crc; time_t when; } aprs_dupes[APRS_DUPE_MAX];
+static int aprs_dupe_next;
+
+static int aprs_convert(const uint8_t *frame, size_t length,
+                        char *out, size_t outsz)
+{
+    if (length < 17 || length > AX25_MAX_FRAME)
+        return -1;
+    char addr[10][16];
+    int hbits[10];
+    int count = 0;
+    size_t off = 0;
+    for (;;) {
+        if (off + AX25_ADDRESS_LEN > length || count >= 10)
+            return -1;
+        const uint8_t *a = frame + off;
+        int n = 0;
+        for (int k = 0; k < 6; k++) {
+            unsigned char c = a[k] >> 1;
+            if (c == ' ' || c == 0)
+                continue;
+            if (!isprint(c))
+                return -1;
+            addr[count][n++] = (char)toupper(c);
+        }
+        addr[count][n] = 0;
+        if (n == 0)
+            return -1;
+        int ssid = (a[6] >> 1) & 0x0f;
+        if (ssid)
+            snprintf(addr[count] + n, sizeof(addr[count]) - (size_t)n,
+                     "-%d", ssid);
+        hbits[count] = (a[6] & 0x80) != 0;
+        int ende = (a[6] & 0x01) != 0;
+        count++;
+        off += AX25_ADDRESS_LEN;
+        if (ende)
+            break;
+    }
+    if (length < 2)
+        return -1;
+    size_t end = length - 2;        /* AX.25 FCS abschneiden */
+    if (count < 2 || off + 2 > end)
+        return -1;
+    unsigned char ctrl = frame[off], pid = frame[off + 1];
+    if ((ctrl & ~0x10) != 0x03)     /* nur UI */
+        return -1;
+    if (pid != 0xF0)                /* nur APRS */
+        return -1;
+    const uint8_t *info = frame + off + 2;
+    size_t ilen = end - off - 2;
+    while (ilen && (info[ilen - 1] == '\r' || info[ilen - 1] == '\n' ||
+                    info[ilen - 1] == 0))
+        ilen--;
+    if (ilen == 0)
+        return -1;
+    size_t pos = 0;
+    int w = snprintf(out + pos, outsz - pos, "%s>%s", addr[1], addr[0]);
+    if (w < 0 || (size_t)w >= outsz - pos)
+        return -1;
+    pos += (size_t)w;
+    for (int i = 2; i < count; i++) {
+        w = snprintf(out + pos, outsz - pos, ",%s%s", addr[i],
+                     hbits[i] ? "*" : "");
+        if (w < 0 || (size_t)w >= outsz - pos)
+            return -1;
+        pos += (size_t)w;
+    }
+    if (pos + 1 >= outsz)
+        return -1;
+    out[pos++] = ':';
+    if (pos + ilen >= outsz)
+        ilen = outsz - pos - 1;
+    memcpy(out + pos, info, ilen);
+    pos += ilen;
+    out[pos] = 0;
+    return (int)pos;
+}
+
+static int aprs_is_dupe(const char *line, size_t len)
+{
+    uint32_t crc = crc32_datarouter((const uint8_t *)line, len);
+    time_t now = time(NULL);
+    for (int i = 0; i < APRS_DUPE_MAX; i++)
+        if (aprs_dupes[i].crc == crc && aprs_dupes[i].when &&
+            now - aprs_dupes[i].when <= APRS_DUPE_SEC)
+            return 1;
+    aprs_dupes[aprs_dupe_next].crc = crc;
+    aprs_dupes[aprs_dupe_next].when = now;
+    aprs_dupe_next = (aprs_dupe_next + 1) % APRS_DUPE_MAX;
+    return 0;
+}
+
+static void send_aprs_to_router(const char *line, size_t len)
+{
+    if (!router_enabled || len == 0 || len > APRS_LINE_MAX)
+        return;
+    uint8_t packet[DR_HEADER_LEN + APRS_LINE_MAX];
+    memset(packet, 0, DR_HEADER_LEN);
+    memcpy(packet, "DRTR", 4);
+    packet[4] = DR_PROTOCOL_VERSION;
+    packet[5] = 10;                 /* DRTR Typ 10 = APRS */
+    packet[8] = 32;
+    struct timespec now;
+    clock_gettime(CLOCK_REALTIME, &now);
+    write_be64(packet + 12, next_packet_id++);
+    write_be64(packet + 20, (uint64_t)now.tv_sec * 1000ull +
+                            (uint64_t)(now.tv_nsec / 1000000));
+    write_be32(packet + 28, 0x55504448u);   /* "UPDH" */
+    write_be64(packet + 40, 0);             /* Rundruf */
+    write_be32(packet + 48, (uint32_t)len);
+    memcpy(packet + DR_HEADER_LEN, line, len);
+    write_be32(packet + 52, crc32_datarouter(packet, 52));
+    send_datarouter_raw(packet, DR_HEADER_LEN + len);
+}
+
 static void process_frame(const uint8_t *frame, size_t length,
                           const struct sockaddr_in *source, int from_router)
 {
@@ -1435,6 +1559,12 @@ static void process_frame(const uint8_t *frame, size_t length,
     if (!from_router) {
         forward_to_datarouter(frame, length);
         forwarded = 1;
+        if (aprs_forward) {
+            char aprsline[APRS_LINE_MAX];
+            int alen = aprs_convert(frame, length, aprsline, sizeof(aprsline));
+            if (alen > 0 && !aprs_is_dupe(aprsline, (size_t)alen))
+                send_aprs_to_router(aprsline, (size_t)alen);
+        }
     }
 
     uint32_t source_ip = 0;
@@ -1665,6 +1795,7 @@ static void print_usage(const char *program_name)
         "  --udp                      use UDP for the datarouter uplink\n"
         "  --tcp                      use TCP for the datarouter uplink (default)\n"
         "  --no-crc                   disable AX.25 FCS check\n"
+        "  --aprs                     APRS-UI-Frames direkt als DRTR Typ 10 in den Router\n"
         "  --api [port]               HTTP JSON API (Standard aus; ohne Port 8008)\n"
         "  -h                         this help\n", program_name);
 }
@@ -1829,6 +1960,8 @@ int main(int argc, char **argv)
             duplicate_time_ms = (uint32_t)strtoul(argv[++i], NULL, 10);
         } else if (!strcmp(argv[i], "--trace")) {
             trace_frames = 1;
+        } else if (!strcmp(argv[i], "--aprs")) {
+            aprs_forward = 1;
         } else if (!strcmp(argv[i], "--no-crc")) {
             check_ax25_crc = 0;
         } else if (!strcmp(argv[i], "--api")) {
