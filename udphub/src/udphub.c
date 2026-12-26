@@ -469,6 +469,28 @@ static struct hub_user *add_or_update_user(
     return user;
 }
 
+/* Tabellen-Key fuer gelernte Eintraege: der letzte wiederholte Via-Hop
+ * (H-Bit gesetzt) = der Digipeater, der den Frame gebracht hat. Ohne
+ * Via-Pfad bzw. ohne wiederholten Hop: das Quellrufzeichen. */
+static const uint8_t *learn_callsign_from_frame(const uint8_t *frame,
+                                                size_t length)
+{
+    const uint8_t *src = frame + 7;
+    if (length < 14 || (frame[13] & 0x01))   /* keine Digis im Pfad */
+        return src;
+    const uint8_t *last = NULL;
+    int off = 14;
+    while (off + AX25_ADDRESS_LEN <= (int)length) {
+        const uint8_t *a = frame + off;
+        if (a[6] & 0x80)                     /* H-Bit: wiederholt */
+            last = a;
+        if (a[6] & 0x01)                     /* letzter Eintrag */
+            break;
+        off += AX25_ADDRESS_LEN;
+    }
+    return last ? last : src;
+}
+
 static struct hub_user *learn_user_from_frame(const uint8_t *frame,
                                               size_t length,
                                               const struct sockaddr_in *source)
@@ -477,7 +499,8 @@ static struct hub_user *learn_user_from_frame(const uint8_t *frame,
         return NULL;
 
     uint8_t callsign[AX25_ADDRESS_LEN];
-    memcpy(callsign, frame + 7, AX25_ADDRESS_LEN);
+    memcpy(callsign, learn_callsign_from_frame(frame, length),
+           AX25_ADDRESS_LEN);
     normalize_callsign(callsign);
 
     struct hub_user *user = find_user(callsign, 1);
