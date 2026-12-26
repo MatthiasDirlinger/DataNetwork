@@ -79,6 +79,23 @@ static const uint8_t *router_heartbeat(uint32_t *len)
         }
     }
 
+    /* Auch die Typen melden, die unsere Peers im Heartbeat anmelden:
+     * dadurch kann ein Router ohne eigenen Dienst eines Typs (z. B. FreeDMR
+     * fuer APRS/Typ 10) als Transit aushelfen, und die Peers duerfen ihm
+     * Pakete dieses Typs schicken. */
+    pthread_mutex_lock(&g.peer_lock);
+    for (int i = 0; i < DR_MAX_PEERS; i++) {
+        struct dr_peer *p = &g.peers[i];
+        if (!p->used)
+            continue;
+        pthread_mutex_lock(&p->lock);
+        if (p->types_known)
+            for (int k = 0; k < 32; k++)
+                mask[k] |= p->types[k];
+        pthread_mutex_unlock(&p->lock);
+    }
+    pthread_mutex_unlock(&g.peer_lock);
+
     /* Typ 4 anmelden: "ich will Routing-Ankuendigungen". Nur wer das
      * meldet, bekommt Typ-4-Pakete - alle anderen Programme (APRS, DMR,
      * DAPNET, ...) sehen davon nichts mehr. */
