@@ -494,15 +494,8 @@ static struct hub_user *learn_user_from_frame(const uint8_t *frame,
             ulog( "udphub: learned user %s\n", call_text);
         }
     } else if (!user->no_spoof) {
-        uint32_t new_ip = ntohl(source->sin_addr.s_addr);
-        uint16_t new_port = ntohs(source->sin_port);
-        /* Lokal gelernte Eintraege (127.0.0.1) nicht durch entfernte Quellen
-         * ueberschreiben (z. B. OE3XVR-5 ueber OE2XZR/XNET); lokal darf
-         * jederzeit aktualisieren. */
-        if (user->ip_address != 0x7f000001u || new_ip == 0x7f000001u) {
-            user->ip_address = new_ip;
-            user->port = new_port;
-        }
+        user->ip_address = ntohl(source->sin_addr.s_addr);
+        user->port = ntohs(source->sin_port);
     }
     user->last_heard = time(NULL);
     user->frames_in++;
